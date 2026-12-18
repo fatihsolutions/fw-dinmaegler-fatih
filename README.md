@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Din Mægler – Deployment og loginoplysninger
 
-## Getting Started
+### Online version (Vercel)
 
-First, run the development server:
+Projektet er deployet på Vercel og kan tilgås via følgende link:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- [Din Mægler – Online hjemmeside](https://fw-dinmaegler-fatih.vercel.app/)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Login
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Login-side:** [Log ind](https://fw-dinmaegler-fatih.vercel.app/login)
+- **E-mail:** admin@admin.dk
+- **Adgangskode:** 1234
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Registrering af ny bruger
 
-## Learn More
+Nye brugere kan oprette en konto via følgende link:
 
-To learn more about Next.js, take a look at the following resources:
+- [Registrer bruger](https://fw-dinmaegler-fatih.vercel.app/register)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### GitHub Repository
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Din Mægler – Kildekode](https://github.com/fatihsolutions/fw-dinmaegler-fatih)
