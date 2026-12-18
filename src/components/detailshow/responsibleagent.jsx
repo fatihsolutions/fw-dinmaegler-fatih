@@ -5,7 +5,7 @@ export default function ResponsibleAgent({ agent }) {
             <p className="mb-3 text-2xl font-bold">Ansvarlig Mægler</p>
             <div className="flex gap-5">
                 <img
-                    className="w-70 h-70"
+                    className="h-70"
                     src={`https://dinmaegler.up.railway.app/file-bucket${agent.image.path}`} alt="" />
                 <div>
                     <h3 className="flex flex-col text-2xl whitespace-nowrap mb-2">{agent.name}</h3>

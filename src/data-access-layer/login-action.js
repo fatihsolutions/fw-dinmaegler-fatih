@@ -48,6 +48,6 @@ export default async function loginAction(prevState, formData) {
 
 
 
-    redirect("/admin");
+    redirect("/");
 
 }

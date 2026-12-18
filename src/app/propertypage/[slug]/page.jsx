@@ -17,7 +17,7 @@ export default async function PropertyPage({ params }) {
         <main>
 
             <PropertyHero home={home.data} />
-            <h1>{home.data.type}</h1>
+            <h1 className="text-center font-bold mb-4">{home.data.type}</h1>
             <PropertyHeader home={home.data} />
             <PropertyDetails home={home.data} />
             <div className="flex w-272 mx-auto"> <PropertyDescription home={home.data} />
